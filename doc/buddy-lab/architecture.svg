@@ -3,7 +3,7 @@
 <desc id="desc">A Linux MCP client reaches Buddy over stdio. The Telnet client uses a synthetic loopback peer. A separate future Windows reader uses port 30000. The System Monitor on 30001 is receive-only. Browser view, WebGL replay and MA 3D each require their own evidence.</desc>
 <defs>
 <style>
-text{font-family:Arial,Helvetica,sans-serif;fill:#171815} .h{font-size:56px;font-weight:bold;letter-spacing:-2px}.k{font-size:20px;letter-spacing:1.4px;font-weight:bold}.n{font-size:28px;font-weight:bold;letter-spacing:-.7px}.p{font-size:22px}.s{font:20px 'Courier New',monospace}.b{fill:#2046ad}.r{fill:#c43526}.y{fill:#ffce38}.w{fill:#f7f1df}.i{fill:none;stroke:#171815;stroke-width:5;stroke-linejoin:round}.thin{stroke:#171815;stroke-width:2}.arrow{fill:none;stroke:#171815;stroke-width:3.5;marker-end:url(#tip)}.both{marker-start:url(#tip)}
+text{font-family:"URW Gothic",Arial,Helvetica,sans-serif;fill:#171815} .h{font-size:56px;font-weight:bold;letter-spacing:-2px}.k{font-size:20px;letter-spacing:1.4px;font-weight:bold}.n{font-size:28px;font-weight:bold;letter-spacing:-.7px}.p{font-size:22px}.s{font:20px 'Source Code Pro','Courier New',monospace}.b{fill:#2046ad}.r{fill:#c43526}.y{fill:#ffce38}.w{fill:#f7f1df}.i{fill:none;stroke:#171815;stroke-width:5;stroke-linejoin:round}.thin{stroke:#171815;stroke-width:2}.arrow{fill:none;stroke:#171815;stroke-width:3.5;marker-end:url(#tip)}.both{marker-start:url(#tip)}
 </style>
 <marker id="tip" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#171815"/></marker>
 <g id="terminal" class="i"><rect x="-38" y="-28" width="76" height="56"/><path d="M-22 -12l13 12-13 12M1 11h21"/></g>
