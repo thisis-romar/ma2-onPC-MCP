@@ -1,0 +1,26 @@
+sequenceDiagram
+    participant H as Lab harness
+    participant C as MCP client
+    participant B as Buddy / stdio
+    participant T as Session and Telnet
+    participant F as Loopback fake
+    H->>F: Bind 127.0.0.1 on ephemeral port
+    F-->>H: Ready and port
+    H->>B: Launch python -m src.server in clean environment
+    C->>B: initialize
+    B-->>C: Capabilities
+    C->>B: notifications/initialized
+    C->>B: tools/list
+    B-->>C: Inventory includes list_system_variables
+    C->>B: tools/call list_system_variables (VERSION prefix)
+    B->>B: Check discovery scope, license and rights
+    B->>T: Resolve session
+    T->>F: Synthetic login
+    F-->>T: Fixture acknowledgement
+    T->>F: ListVar
+    F-->>T: Synthetic VERSION and unrelated field
+    T-->>B: Text
+    B-->>C: Parsed variables and unfiltered raw response
+    C->>H: Retain only expected version assertion
+    H->>B: Close stdin and await exit
+    H->>F: Verify exact exchange and close

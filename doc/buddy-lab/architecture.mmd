@@ -1,0 +1,26 @@
+flowchart TB
+    subgraph linux["A · Linux lab / proposed isolated runner"]
+        direction LR
+        VS["VS Code provider"] -. registers .-> C["MCP client"]
+        C <-->|"stdio"| B["Buddy / Python"]
+        S["Versioned skills"] -. resources .-> B
+        B <-->|"scope, license, rights"| T["Session + Telnet client"]
+        T <-->|"loopback / ListVar"| F["Deterministic fake"]
+    end
+    subgraph win["B · Future private Windows host / issue #70"]
+        direction LR
+        R["Scoped local reader"] <-->|"one approved read / TCP 30000"| P["grandMA2 onPC / offline show"]
+        P -->|"TCP 30001 / receive only"| M["System Monitor observer"]
+    end
+    subgraph opt["C · Optional surfaces / separate evidence"]
+        direction LR
+        D["Desktop pixels"] --> V["View-only browser"]
+        E["Synthetic events"] --> W["WebGL replay"]
+        N["MA-Net session"] <--> A["MA 3D"]
+    end
+    classDef exists fill:#2046ad,stroke:#171815,color:#fff
+    classDef planned fill:#ffce38,stroke:#171815,color:#171815
+    classDef gated fill:#f7f1df,stroke:#c43526,stroke-width:3px,color:#171815
+    class B,S,T,VS exists
+    class C,F planned
+    class R,P,M gated

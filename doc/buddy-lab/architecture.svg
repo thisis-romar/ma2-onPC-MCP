@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" role="img" aria-labelledby="title desc">
+<title id="title">GrandPA2-Buddy • Three independent test boundaries</title>
+<desc id="desc">A Linux MCP client reaches Buddy over stdio. The Telnet client uses a synthetic loopback peer. A separate future Windows reader uses port 30000. The System Monitor on 30001 is receive-only. Browser view, WebGL replay and MA 3D each require their own evidence.</desc>
+<defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#171815} .h{font-size:56px;font-weight:bold;letter-spacing:-2px}.k{font-size:20px;letter-spacing:1.4px;font-weight:bold}.n{font-size:28px;font-weight:bold;letter-spacing:-.7px}.p{font-size:22px}.s{font:20px 'Courier New',monospace}.b{fill:#2046ad}.r{fill:#c43526}.y{fill:#ffce38}.w{fill:#f7f1df}.i{fill:none;stroke:#171815;stroke-width:5;stroke-linejoin:round}.thin{stroke:#171815;stroke-width:2}.arrow{fill:none;stroke:#171815;stroke-width:3.5;marker-end:url(#tip)}.both{marker-start:url(#tip)}
+</style>
+<marker id="tip" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#171815"/></marker>
+<g id="terminal" class="i"><rect x="-38" y="-28" width="76" height="56"/><path d="M-22 -12l13 12-13 12M1 11h21"/></g>
+<g id="screen" class="i"><rect x="-39" y="-30" width="78" height="51"/><path d="M0 21v12m-23 0h46"/></g>
+<g id="faders" class="i"><path d="M-26 -31v62M0 -31v62M26 -31v62M-36 -14h20M-10 14h20M16 -5h20" stroke-width="7"/></g>
+</defs>
+<rect width="1440" height="1050" class="w"/>
+<path class="thin" d="M48 54H1392M48 166H1392M48 510H1392M48 784H1392M48 1002H1392"/>
+<text x="48" y="39" class="k">GRANDPA2-BUDDY   /   ARCHITECTURE</text>
+<text x="1392" y="39" text-anchor="end" class="s">REVIEW   ·   01 / 02</text>
+<text x="48" y="128" class="h">Where one read travels</text>
+<circle cx="820" cy="110" r="12" class="b"/><text x="843" y="118" class="p">Existing</text>
+<rect x="972" y="98" width="24" height="24" class="y"/><text x="1009" y="118" class="p">Proposed</text>
+<path d="M1167 96l15 27h-30z" class="r"/><text x="1195" y="118" class="p">Approval required</text>
+<text x="48" y="209" class="k">A   /   LINUX LAB</text><text x="1392" y="209" class="s" text-anchor="end">ISOLATED LOOPBACK   ·   SYNTHETIC DATA</text>
+<path class="arrow both" d="M238 317H447"/><path class="arrow both" d="M589 317H816"/><path class="arrow both" d="M956 317H1165"/>
+<g text-anchor="middle">
+<text x="343" y="294" class="p">MCP stdio</text><text x="702" y="294" class="p">Policy checks</text><text x="1060" y="294" class="p">ListVar</text>
+<rect x="119" y="263" width="108" height="108" class="y"/><use href="#terminal" x="173" y="317"/>
+<circle cx="518" cy="317" r="58" class="b"/><path d="M500 292L477 317L500 342M536 292L559 317L536 342M526 286L510 348" stroke="#f7f1df" stroke-width="7" fill="none"/>
+<circle cx="886" cy="317" r="58" class="b"/><path d="M850 305H922l-16 -16M922 329H850l16 16" fill="none" stroke="#f7f1df" stroke-width="7"/>
+<rect x="1182" y="263" width="108" height="108" class="y"/><path class="i" d="M1267 314a31 31 0 1 0-6 22m6-43v22h-22"/><circle cx="1236" cy="317" r="8"/>
+<text x="173" y="413" class="n">MCP test client</text><text x="518" y="413" class="n">Buddy in Python</text><text x="886" y="413" class="n">Session + Telnet</text><text x="1236" y="413" class="n">Fake peer</text>
+<text x="173" y="446" class="p">One tool call</text><text x="518" y="446" class="s">src.server:main</text><text x="886" y="446" class="p">Local connection</text><text x="1236" y="446" class="p">Fixed reply</text>
+</g>
+<text x="48" y="487" class="p">VS Code registers the server. Buddy exposes versioned skills as resources. The lab checks one discovery read.</text>
+<path d="M63 534l15 27H48z" class="r"/>
+<text x="93" y="557" class="k">B   /   WINDOWS HOST</text><text x="1392" y="557" class="s" text-anchor="end">FUTURE   ·   LICENSE GATE #70   ·   NO LINUX BRIDGE</text>
+<path class="arrow both" d="M237 644H648"/><path class="arrow" d="M774 644H1171"/>
+<use href="#terminal" x="173" y="644"/><use href="#faders" x="710" y="644"/><use href="#screen" x="1236" y="644"/>
+<g text-anchor="middle">
+<text x="443" y="623" class="p">One approved read</text><text x="443" y="677" class="s">TCP 30000</text>
+<text x="975" y="623" class="p">Receive only</text><text x="975" y="677" class="s">TCP 30001</text>
+<text x="173" y="716" class="n">Local reader</text><text x="710" y="716" class="n">grandMA2 onPC</text><text x="1236" y="716" class="n">System Monitor</text>
+<text x="173" y="749" class="p">Strict allowlist</text><text x="710" y="749" class="p">Disposable offline show</text><text x="1236" y="749" class="p">No commands</text>
+</g>
+<text x="48" y="830" class="k">C   /   OPTIONAL VIEWS</text><text x="1392" y="830" class="s" text-anchor="end">SEPARATE TESTS   ·   NONE REQUIRED FOR BUDDY</text>
+<path class="thin" d="M485 863v107M941 863v107"/>
+<use href="#screen" x="103" y="915"/><circle cx="103" cy="911" r="10" class="b"/>
+<text x="174" y="906" class="n">Browser view</text><text x="174" y="945" class="p">Actual desktop pixels</text>
+<path d="M548 878l41 70h-82z" class="y"/><path d="M549 893l27 46h-54z" class="i"/>
+<text x="616" y="906" class="n">WebGL replay</text><text x="616" y="945" class="p">Synthetic events only</text>
+<path d="M1005 877l37 20v40l-37 20-37-20v-40zM968 897l37 20 37-20m-37 20v40" class="i"/>
+<text x="1075" y="906" class="n">MA 3D</text><text x="1075" y="945" class="p">Joins an MA-Net session</text>
+<text x="48" y="1033" class="s">PUBLIC SOURCE   /   105c1dd</text><text x="1392" y="1033" text-anchor="end" class="s">DESIGN REVIEW   ·   NO LIVE QUALIFICATION</text>
+</svg>

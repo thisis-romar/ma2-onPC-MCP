@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" role="img" aria-labelledby="title desc">
+<title id="title">GrandPA2-Buddy • One discovery transaction</title>
+<desc id="desc">Proposed one-shot version read. Discovery precedes any console traffic. The fixture receives one login and one ListVar. Keep only the parsed version assertion.</desc>
+<defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#171815} .h{font-size:56px;font-weight:bold;letter-spacing:-2px}.k{font-size:20px;letter-spacing:1.4px;font-weight:bold}.n{font-size:28px;font-weight:bold;letter-spacing:-.7px}.p{font-size:22px}.s{font:20px 'Courier New',monospace}.b{fill:#2046ad}.r{fill:#c43526}.y{fill:#ffce38}.w{fill:#f7f1df}.i{fill:none;stroke:#171815;stroke-width:5;stroke-linejoin:round}.thin{stroke:#171815;stroke-width:2}.arrow{fill:none;stroke:#171815;stroke-width:3.5;marker-end:url(#tip)}.both{marker-start:url(#tip)}
+</style>
+<marker id="tip" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#171815"/></marker>
+<g id="terminal" class="i"><rect x="-38" y="-28" width="76" height="56"/><path d="M-22 -12l13 12-13 12M1 11h21"/></g>
+<g id="screen" class="i"><rect x="-39" y="-30" width="78" height="51"/><path d="M0 21v12m-23 0h46"/></g>
+<g id="faders" class="i"><path d="M-26 -31v62M0 -31v62M26 -31v62M-36 -14h20M-10 14h20M16 -5h20" stroke-width="7"/></g>
+</defs>
+<rect width="1440" height="1050" class="w"/>
+<path class="thin" d="M48 54H1392M48 166H1392M48 978H1392"/>
+<text x="48" y="39" class="k" text-anchor="start">GRANDPA2-BUDDY   /   PROPOSED LINUX TEST</text>
+<text x="1392" y="39" class="s" text-anchor="end">REVIEW   ·   02 / 02</text>
+<text x="48" y="128" class="h" text-anchor="start">One call, one reply</text>
+<text x="1392" y="124" class="k" text-anchor="end">TIME FLOWS DOWN   ↓</text>
+<path stroke="#171815" stroke-width="2" stroke-dasharray="5 7" opacity=".4" d="M103 230V951"/><text x="103" y="213" class="n" text-anchor="middle">Harness</text>
+<path stroke="#171815" stroke-width="2" stroke-dasharray="5 7" opacity=".4" d="M370 230V951"/><text x="370" y="213" class="n" text-anchor="middle">MCP client</text>
+<path stroke="#171815" stroke-width="2" stroke-dasharray="5 7" opacity=".4" d="M705 230V951"/><text x="705" y="213" class="n" text-anchor="middle">Buddy</text>
+<path stroke="#171815" stroke-width="2" stroke-dasharray="5 7" opacity=".4" d="M1030 230V951"/><text x="1030" y="213" class="n" text-anchor="middle">Telnet client</text>
+<path stroke="#171815" stroke-width="2" stroke-dasharray="5 7" opacity=".4" d="M1324 230V951"/><text x="1324" y="213" class="n" text-anchor="middle">Fake peer</text>
+<path class="arrow" d="M103 270H1319"/><circle cx="103" cy="270" r="6" class="b"/><text x="713" y="261" class="p" text-anchor="middle">Bind an ephemeral loopback port and await readiness</text>
+<path class="arrow" d="M103 315H700"/><circle cx="103" cy="315" r="6" class="b"/><text x="404" y="306" class="p" text-anchor="middle">Launch python -m src.server</text>
+<path class="arrow" d="M370 360H700"/><circle cx="370" cy="360" r="6" class="b"/><text x="537" y="351" class="p" text-anchor="middle">Initialize MCP</text>
+<path class="arrow" d="M705 405H375" style="stroke-dasharray:7 5"/><circle cx="705" cy="405" r="6" class="b"/><text x="537" y="396" class="p" text-anchor="middle">Capabilities</text>
+<path class="arrow" d="M370 450H700"/><circle cx="370" cy="450" r="6" class="b"/><text x="537" y="441" class="p" text-anchor="middle">Initialized · tools/list</text>
+<path class="arrow" d="M705 495H375" style="stroke-dasharray:7 5"/><circle cx="705" cy="495" r="6" class="b"/><text x="537" y="486" class="p" text-anchor="middle">Read tool available</text>
+<path class="arrow" d="M370 540H700"/><circle cx="370" cy="540" r="6" class="b"/><rect x="415" y="509" width="245" height="28" class="y"/><text x="537" y="531" class="p" text-anchor="middle">list_system_variables</text>
+<path class="arrow" d="M705 585H1025"/><circle cx="705" cy="585" r="6" class="b"/><text x="867" y="576" class="p" text-anchor="middle">Check policy · get session</text>
+<path class="arrow" d="M1030 630H1319"/><circle cx="1030" cy="630" r="6" class="b"/><text x="1177" y="621" class="p" text-anchor="middle">Synthetic login</text>
+<path class="arrow" d="M1324 675H1035" style="stroke-dasharray:7 5"/><circle cx="1324" cy="675" r="6" class="b"/><text x="1177" y="666" class="p" text-anchor="middle">Acknowledgement</text>
+<path class="arrow" d="M1030 720H1319"/><circle cx="1030" cy="720" r="6" class="b"/><rect x="1122" y="689" width="110" height="28" class="y"/><text x="1177" y="711" class="p" text-anchor="middle">ListVar</text>
+<path class="arrow" d="M1324 765H1035" style="stroke-dasharray:7 5"/><circle cx="1324" cy="765" r="6" class="b"/><text x="1177" y="756" class="p" text-anchor="middle">VERSION + OTHER</text>
+<path class="arrow" d="M1030 810H710" style="stroke-dasharray:7 5"/><circle cx="1030" cy="810" r="6" class="b"/><text x="867" y="801" class="p" text-anchor="middle">Full reply</text>
+<path class="arrow" d="M705 855H375" style="stroke-dasharray:7 5"/><circle cx="705" cy="855" r="6" class="b"/><text x="537" y="846" class="p" text-anchor="middle">Parsed map + raw reply</text>
+<path class="arrow" d="M370 900H108" style="stroke-dasharray:7 5"/><circle cx="370" cy="900" r="6" class="b"/><text x="236" y="891" class="p" text-anchor="middle">Version assertion</text>
+<path class="arrow" d="M103 945H1319"/><circle cx="103" cy="945" r="6" class="b"/><text x="713" y="936" class="p" text-anchor="middle">Close stdin · check exit and peer EOF · release fixture</text>
+<text x="48" y="1021" class="s" text-anchor="start">KEEP   /   $VERSION = LAB-01</text>
+<text x="1392" y="1021" class="s" text-anchor="end">DISCARD   /   LOGIN DETAILS AND RAW RESPONSE</text>
+</svg>
