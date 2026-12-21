@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">GrandPA2-Buddy • A single version read</title>
+<desc id="desc">Forty-second silent walkthrough of the proposed Linux fixture, response filtering, separate Windows gate and optional views. See README for the text version.</desc>
+<style>.display{font-family:"URW Gothic","Century Gothic",Arial,sans-serif;font-weight:700;letter-spacing:-1px}.mono{font-family:"Source Code Pro","Liberation Mono",monospace;font-weight:500}</style>
+<rect x="0" y="0" width="1280" height="720" fill="#f7f1df"/>
+<rect x="54" y="80" width="1172" height="3" fill="#171815"/>
+<rect x="54" y="590" width="1172" height="3" fill="#171815"/>
+<text x="54" y="55" font-size="31" fill="#171815" text-anchor="start" class="display">GrandPA2-Buddy</text>
+<text x="1225" y="53" font-size="21" fill="#171815" text-anchor="end" class="mono">ARCHITECTURE   /   DESIGN REVIEW</text>
+
+<!-- 1 EXISTING SERVER -->
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="0s" dur="8s"/>
+<text x="640" y="54" font-size="20" fill="#171815" text-anchor="middle" class="mono">01   /   EXISTING SERVER</text>
+<g><animateTransform attributeName="transform" type="translate" from="0 30" to="0 0" begin="0.01s" dur="0.75s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="0.01s"/><text x="54" y="175" font-size="68" fill="#171815" text-anchor="start" class="display">Buddy speaks MCP over stdio.</text>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="-160 0" to="0 0" begin="0.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="0.05s"/><rect x="103" y="250" width="215" height="215" fill="#ffce38"/>
+<path d="M145 309h130v96h-130zM172 335l23 22-23 22M214 378h34" fill="none" stroke="#171815" stroke-width="9"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="160 0" to="0 0" begin="0.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="0.05s"/><circle cx="1064" cy="357" r="114" fill="#2046ad"/>
+<path d="M1031 313l-43 44 43 44M1097 313l43 44-43 44M1078 302l-28 110" fill="none" stroke="#f7f1df" stroke-width="12"/>
+</g>
+<path d="M340 335H926l-20 -20m20 20-20 20M926 383H340l20 20m-20 -20 20 -20" fill="none" stroke="#171815" stroke-width="5"/>
+<text x="636" y="300" font-size="22" fill="#171815" text-anchor="middle" class="mono">initialize  /  tools/list</text>
+<text x="636" y="437" font-size="22" fill="#171815" text-anchor="middle" class="mono">tool catalog</text>
+<text x="210" y="531" font-size="33" fill="#171815" text-anchor="middle" class="display">MCP client</text>
+<text x="1064" y="531" font-size="33" fill="#171815" text-anchor="middle" class="display">Python server</text>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="1.1s" dur="1.5s"/><animateTransform attributeName="transform" type="translate" from="0 0" to="578 0" begin="1.1s" dur="1.5s"/><circle cx="342" cy="335" r="15" fill="#c43526"/>
+</g><g visibility="hidden"><set attributeName="visibility" to="visible" begin="3.2s" dur="1.5s"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-580 0" begin="3.2s" dur="1.5s"/><circle cx="924" cy="383" r="15" fill="#2046ad"/>
+</g><text x="54" y="655" font-size="30" fill="#171815" text-anchor="start" class="display">VS Code can register the same server. Skills are versioned resources.</text>
+</g>
+
+<!-- 2 PROPOSED LINUX LAB -->
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="8s" dur="8s"/>
+<text x="640" y="54" font-size="20" fill="#171815" text-anchor="middle" class="mono">02   /   PROPOSED LINUX LAB</text>
+<g><animateTransform attributeName="transform" type="translate" from="0 30" to="0 0" begin="8.01s" dur="0.75s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="8.01s"/><text x="54" y="175" font-size="68" fill="#171815" text-anchor="start" class="display">One read stays on loopback.</text>
+</g>
+<path d="M195 355H1080" fill="none" stroke="#171815" stroke-width="6"/>
+<g><animateTransform attributeName="transform" type="translate" from="-105 0" to="0 0" begin="8.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="8.05s"/><circle cx="176" cy="355" r="95" fill="#2046ad"/>
+<path d="M133 321l37 34-37 34M190 386h42" fill="none" stroke="#f7f1df" stroke-width="10"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="105 0" to="0 0" begin="8.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="8.05s"/><rect x="986" y="261" width="188" height="188" fill="#ffce38"/>
+<path d="M1130 355a50 50 0 1 0-10 30m10-66v36h-37" fill="none" stroke="#171815" stroke-width="9"/>
+<circle cx="1080" cy="355" r="12" fill="#171815"/>
+</g>
+<text x="628" y="297" font-size="22" fill="#171815" text-anchor="middle" class="mono">list_system_variables</text>
+<text x="628" y="432" font-size="22" fill="#171815" text-anchor="middle" class="mono">ListVar</text>
+<g><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="8.08s" dur="0.82s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="8.08s"/><rect x="407" y="321" width="16" height="68" fill="#171815"/>
+<text x="415" y="501" font-size="22" fill="#171815" text-anchor="middle" class="mono">Scope</text>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="8.17s" dur="0.82s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="8.17s"/><rect x="621" y="321" width="16" height="68" fill="#171815"/>
+<text x="629" y="501" font-size="22" fill="#171815" text-anchor="middle" class="mono">License</text>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="8.26s" dur="0.82s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="8.26s"/><rect x="835" y="321" width="16" height="68" fill="#171815"/>
+<text x="843" y="501" font-size="22" fill="#171815" text-anchor="middle" class="mono">Rights</text>
+</g>
+<text x="176" y="505" font-size="33" fill="#171815" text-anchor="middle" class="display">Buddy</text>
+<text x="1080" y="505" font-size="33" fill="#171815" text-anchor="middle" class="display">Fake peer</text>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="9.1s" dur="1.5s"/><animateTransform attributeName="transform" type="translate" from="0 0" to="703 0" begin="9.1s" dur="1.5s"/><circle cx="272" cy="355" r="15" fill="#c43526"/>
+</g><g visibility="hidden"><set attributeName="visibility" to="visible" begin="11.4s" dur="1.5s"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-704 0" begin="11.4s" dur="1.5s"/><circle cx="976" cy="355" r="15" fill="#2046ad"/>
+</g><text x="54" y="655" font-size="30" fill="#171815" text-anchor="start" class="display">The test peer accepts a synthetic login and one ListVar command.</text>
+</g>
+
+<!-- 3 SYNTHETIC RESULT -->
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="16s" dur="8s"/>
+<text x="640" y="54" font-size="20" fill="#171815" text-anchor="middle" class="mono">03   /   SYNTHETIC RESULT</text>
+<g><animateTransform attributeName="transform" type="translate" from="0 30" to="0 0" begin="16.01s" dur="0.75s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="16.01s"/><text x="54" y="175" font-size="68" fill="#171815" text-anchor="start" class="display">Keep only the version.</text>
+</g>
+<rect x="55" y="242" width="535" height="269" fill="#171815"/>
+<text x="84" y="290" font-size="21" fill="#ffce38" text-anchor="start" class="mono">RAW REPLY</text>
+<g><animateTransform attributeName="transform" type="translate" from="0 30" to="0 0" begin="16.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="16.05s"/><text x="84" y="366" font-size="35" fill="#f7f1df" text-anchor="start" class="mono">$VERSION = LAB-01</text>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="0 40" to="0 0" begin="16.18s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="16.18s"/><text x="84" y="438" font-size="35" fill="#f7f1df" text-anchor="start" class="mono">$OTHER   = OMIT</text>
+</g>
+<path d="M611 374h142l-22 -22m22 22-22 22" fill="none" stroke="#171815" stroke-width="7"/>
+<g><animateTransform attributeName="transform" type="translate" from="36 0" to="0 0" begin="16.24s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="16.24s"/><rect x="788" y="242" width="437" height="269" fill="#2046ad"/>
+<text x="816" y="290" font-size="21" fill="#f7f1df" text-anchor="start" class="mono">PARSED VERSION</text>
+<text x="814" y="425" font-size="94" fill="#f7f1df" text-anchor="start" class="display">LAB-01</text>
+</g>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="17.15s" dur="1.5s"/><animateTransform attributeName="transform" type="translate" from="0 0" to="132 0" begin="17.15s" dur="1.5s"/><circle cx="615" cy="374" r="15" fill="#c43526"/>
+</g><rect x="79" y="424" width="0" height="7" fill="#ffce38"><animate attributeName="width" from="0" to="325" begin="18.9s" dur=".65s" fill="freeze"/></rect><text x="54" y="655" font-size="30" fill="#171815" text-anchor="start" class="display">The prefix filters the parsed map. The raw reply still contains both fields.</text>
+</g>
+
+<!-- 4 FUTURE WINDOWS HOST -->
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="24s" dur="8s"/>
+<text x="640" y="54" font-size="20" fill="#171815" text-anchor="middle" class="mono">04   /   FUTURE WINDOWS HOST</text>
+<g><animateTransform attributeName="transform" type="translate" from="0 30" to="0 0" begin="24.01s" dur="0.75s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="24.01s"/><text x="54" y="175" font-size="68" fill="#171815" text-anchor="start" class="display">Windows needs separate approval.</text>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" begin="24.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="24.05s"/><rect x="54" y="218" width="1172" height="52" fill="#ffce38"/>
+<text x="640" y="253" font-size="24" fill="#171815" text-anchor="middle" class="mono">#70   /   APPROVED HOST   +   DISPOSABLE OFFLINE SHOW</text>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="-60 0" to="0 0" begin="24.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="24.05s"/><path d="M104 336h130v96h-130zM131 362l23 22-23 22M173 405h34" fill="none" stroke="#171815" stroke-width="9"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="24.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="24.05s"/><path d="M592 322v124M573 357h38" fill="none" stroke="#171815" stroke-width="12"/>
+<path d="M637 322v124M618 409h38" fill="none" stroke="#171815" stroke-width="12"/>
+<path d="M682 322v124M663 376h38" fill="none" stroke="#171815" stroke-width="12"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="60 0" to="0 0" begin="24.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="24.05s"/><path d="M1037 330h144v94h-144zM1109 424v24m-41 0h82" fill="none" stroke="#171815" stroke-width="9"/>
+</g>
+<path d="M282 367l-17 17 17 17M265 384h280l-17 -17m17 17-17 17M1015 384H727M1015 384l-17 -17m17 17-17 17" fill="none" stroke="#171815" stroke-width="5"/>
+<text x="405" y="356" font-size="22" fill="#171815" text-anchor="middle" class="mono">TCP 30000</text>
+<text x="870" y="356" font-size="22" fill="#171815" text-anchor="middle" class="mono">TCP 30001</text>
+<text x="169" y="509" font-size="33" fill="#171815" text-anchor="middle" class="display">Local reader</text>
+<text x="637" y="509" font-size="33" fill="#171815" text-anchor="middle" class="display">grandMA2 onPC</text>
+<text x="1109" y="509" font-size="33" fill="#171815" text-anchor="middle" class="display">Monitor</text>
+<text x="405" y="431" font-size="22" fill="#171815" text-anchor="middle" class="mono">Scoped read</text>
+<text x="870" y="431" font-size="22" fill="#171815" text-anchor="middle" class="mono">Receive only</text>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="25.6s" dur="1.5s"/><animateTransform attributeName="transform" type="translate" from="0 0" to="266 0" begin="25.6s" dur="1.5s"/><circle cx="269" cy="384" r="15" fill="#2046ad"/>
+</g><g visibility="hidden"><set attributeName="visibility" to="visible" begin="27.25s" dur="1.5s"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-266 0" begin="27.25s" dur="1.5s"/><circle cx="537" cy="384" r="15" fill="#2046ad"/>
+</g><g visibility="hidden"><set attributeName="visibility" to="visible" begin="29.25s" dur="1.5s"/><animateTransform attributeName="transform" type="translate" from="0 0" to="277 0" begin="29.25s" dur="1.5s"/><circle cx="732" cy="384" r="15" fill="#c43526"/>
+</g><text x="54" y="655" font-size="30" fill="#171815" text-anchor="start" class="display">The monitor sends no commands. Guard each read on the command port.</text>
+</g>
+
+<!-- 5 OPTIONAL VIEWS -->
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="32s" fill="freeze"/>
+<text x="640" y="54" font-size="20" fill="#171815" text-anchor="middle" class="mono">05   /   OPTIONAL VIEWS</text>
+<g><animateTransform attributeName="transform" type="translate" from="0 30" to="0 0" begin="32.01s" dur="0.75s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="32.01s"/><text x="54" y="175" font-size="68" fill="#171815" text-anchor="start" class="display">Three views, three different tests.</text>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="-90 0" to="0 0" begin="32.05s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="32.05s"/><path d="M153 297h144v94h-144zM225 391v24m-41 0h82" fill="none" stroke="#171815" stroke-width="9"/>
+<circle cx="225" cy="342" r="26" fill="#2046ad"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="32.1s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="32.1s"/><circle cx="639" cy="351" r="88" fill="#ffce38"/>
+<path d="M612 304l77 47-77 47z" fill="#171815"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" from="90 0" to="0 0" begin="32.18s" dur="0.95s" calcMode="spline" keyTimes="0;1" keySplines=".2 .65 .25 1" fill="freeze"/><set attributeName="visibility" to="hidden" begin="0s" dur="32.18s"/><path d="M1053 266l80 44v90l-80 44-80-44v-90zM973 310l80 44 80-44M1053 354v90" fill="none" stroke="#171815" stroke-width="8"/>
+<circle cx="1053" cy="354" r="16" fill="#c43526"/>
+</g>
+<text x="225" y="505" font-size="33" fill="#171815" text-anchor="middle" class="display">Browser view</text>
+<text x="225" y="549" font-size="22" fill="#171815" text-anchor="middle" class="mono">Desktop pixels</text>
+<text x="639" y="505" font-size="33" fill="#171815" text-anchor="middle" class="display">WebGL replay</text>
+<text x="639" y="549" font-size="22" fill="#171815" text-anchor="middle" class="mono">Synthetic events</text>
+<text x="1053" y="505" font-size="33" fill="#171815" text-anchor="middle" class="display">MA 3D</text>
+<text x="1053" y="549" font-size="22" fill="#171815" text-anchor="middle" class="mono">MA-Net session</text>
+<text x="54" y="655" font-size="30" fill="#171815" text-anchor="start" class="display">Buddy can run its Linux test without any of these views.</text>
+</g>
+<rect x="54" y="693" width="0" height="7" fill="#c43526"><animate attributeName="width" from="0" to="1172" begin="0s" dur="40s" fill="freeze"/></rect>
+</svg>
